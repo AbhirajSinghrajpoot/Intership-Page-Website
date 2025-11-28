@@ -268,62 +268,171 @@ body {
 }
 
 
+
+/* 📱 Mobile & Small Devices */
 @media (max-width: 600px) {
 
+    /* Navbar Responsive */
     .nav {
         flex-direction: column;
-        gap: 8px;
+        text-align: center;
+        padding: 12px 0;
+        height: auto;
+        gap: 10px;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    /* Main Container */
+    .container {
+        padding: 20px;
+        width: 100%;
         text-align: center;
     }
 
-    .nav-right {
-        font-size: 13px;
-        padding: 0;
-        white-space: nowrap;
-    }
-
     .title {
-        font-size: 26px;
+        font-size: 1.4rem;
+        margin-bottom: 5px;
     }
 
     .sub {
-        font-size: 15px;
+        font-size: 0.95rem;
+        margin-bottom: 20px;
     }
 
+    /* Make cards full width & stacked */
     .grid {
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
     }
 
     .card {
-        padding: 18px;
+        width: 100%;
+        max-width: 360px;
+        padding: 16px;
+        border-radius: 12px;
+        background: #1c1c1c;
     }
 
+    /* Card image scaling */
     .card img {
-        height: 130px !important;
-        width: 100% !important;
+        width: 100%;
+        height: auto;
+        margin-bottom: 15px;
     }
 
+    /* Text adjustments */
     .card h3 {
-        font-size: 18px;
+        font-size: 1.1rem;
+        margin-bottom: 8px;
     }
 
     .card p {
-        font-size: 13px;
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+
+    .card button {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        font-size: 0.9rem;
     }
 }
 
+/* 📲 370px – 550px screens */
+@media (min-width: 370px) and (max-width: 550px) {
 
-@media (max-width: 400px) {
+    .nav {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px 0;
+        gap: 8px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0px;
+        text-align: center;
+        margin: 14px 2px;
+    }
 
     .title {
-        font-size: 22px;
+        font-size: 1.3rem;
+        margin-bottom: 6px;
+    }
+
+    .sub {
+        font-size: 1rem;
+        margin-bottom: 18px;
+    }
+
+    /* Grid → Single Column Layout */
+    .grid {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        align-items: center;
+    }
+
+    /* Card full responsive */
+    .card {
+        width: 92%;
+        padding: 14px;
+        border-radius: 14px;
+        text-align: center;
     }
 
     .card img {
-        height: 110px !important;
+        width: 100%;
+        height: auto;
+        margin-bottom: 12px;
     }
 
-    .nav-right {
-        font-size: 12px;
+    .card h3 {
+        font-size: 1.15rem;
     }
+
+    .card p {
+        font-size: 0.9rem;
+    }
+
+    .card button {
+        width: 100%;
+        padding: 10px;
+        font-size: 0.9rem;
+        border-radius: 8px;
+    }
+}
+
+@media (min-width: 370px) and (max-width: 550px) {
+
+    .nav {
+        width: 100%;
+        padding: 10px 0;
+        margin: 0;
+        border-radius: 0;
+        justify-content: space-between;
+    }
+
+    .nav-left, .nav-right {
+        width: auto;
+    }
+
+    .nav a {
+        font-size: 0.9rem;
+    }
+
+    /* Ensure container not affecting nav */
+    body, html {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+    }
+
 }
